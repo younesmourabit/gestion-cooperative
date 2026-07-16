@@ -1,9 +1,9 @@
 # Gestion Coopérative JEE
 
-## 📝 Description du Projet
+## Description du Projet
 **Gestion Coopérative JEE** est une application web développée en Java EE (Enterprise Edition). Elle permet de gérer les activités d'une coopérative, notamment la gestion des utilisateurs, des produits et des commandes. Le projet suit l'architecture MVC (Modèle-Vue-Contrôleur) et utilise des Servlets, des JSP et une base de données MySQL.
 
-## 🛠️ Technologies Utilisées
+## Technologies Utilisées
 * **Langage :** Java (JDK 8 ou supérieur)
 * **Frontend :** JSP (JavaServer Pages), HTML, CSS
 * **Backend :** Java EE (Servlets)
@@ -11,7 +11,7 @@
 * **IDE recommandé :** NetBeans (Le projet contient déjà le dossier `nbproject` et `build.xml` configurés pour NetBeans/Ant)
 * **Serveur d'application :** Apache Tomcat (ou GlassFish)
 
-## 🗂️ Structure du Projet
+## Structure du Projet
 Le projet suit une structure MVC classique :
 * `src/java/model/` : Les classes représentant les entités de la base de données (Commande, Produit, Utilisateur).
 * `src/java/dao/` : Les classes d'accès aux données (Data Access Object) pour interagir avec la base de données.
@@ -19,14 +19,14 @@ Le projet suit une structure MVC classique :
 * `src/java/util/` : Classes utilitaires, notamment `DBConnection.java` pour la connexion à la base de données.
 * `web/` : Les fichiers frontend (JSP, HTML, CSS).
 
-## ⚙️ Prérequis
+## Prérequis
 Avant de commencer, assurez-vous d'avoir installé les outils suivants :
 1. **Java Development Kit (JDK)**
 2. **Apache Tomcat** (serveur web pour exécuter l'application)
 3. **Serveur MySQL** (ex: XAMPP, WAMP ou MySQL Workbench)
 4. **NetBeans IDE** (optionnel mais recommandé pour ce projet)
 
-## 🚀 Installation et Déploiement
+## Installation et Déploiement
 
 ### 1. Cloner le dépôt
 ```bash
@@ -53,8 +53,4 @@ private static final String PASSWORD = "votre_mot_de_passe"; // À modifier selo
 4. Faites un clic droit sur le projet et cliquez sur **Run** (ou appuyez sur F6).
 5. L'application devrait s'ouvrir dans votre navigateur par défaut (généralement à l'adresse `http://localhost:8080/GestionCooperative_JEE/`).
 
-## 🤝 Contribution
-Les contributions, les problèmes (issues) et les demandes d'ajout de fonctionnalités (pull requests) sont les bienvenus.
 
-## 📄 Licence
-[Ajoutez ici le type de licence, ex: MIT License]
